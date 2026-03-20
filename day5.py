@@ -37,10 +37,72 @@
 # print("'a' in string:", 'a' in text)
 # print("'Python' NOT in string:", 'Python' not in text)
 
-a = int(input("Enter first integer: "))
-b = int(input("Enter second integer: "))
-print("a & b =", a & b)
-print("a | b =", a | b)
-print("a ^ b =", a ^ b)
-print("a << 2 =", a << 2)
-print("b >> 1 =", b >> 1)
+# a = int(input("Enter first integer: "))
+# b = int(input("Enter second integer: "))
+# print("a & b =", a & b)
+# print("a | b =", a | b)
+# print("a ^ b =", a ^ b)
+# print("a << 2 =", a << 2)
+# print("b >> 1 =", b >> 1)
+
+
+#list is a collection of items which is ordered,mutable,changeable. It allows duplicate members.
+# items=["apple", "banana", "cherry"]#list
+# print(items[0])#indexing
+
+# items.pop(1)#removing last element
+# print(items)
+
+# items.append("grapes")#adding element
+# print(items)
+
+# print(items[-1])#negative indexing
+
+# items.remove("banana")#removing element by value
+# print(items)
+
+#items.insert(2,"orange")#inserting element at specific position
+#print(items)
+
+# items[0]='kiwi'#modifying element
+# print(items)
+
+# l=[10,20,30,40,50,60]
+# print(l[0:4])#slicing
+# print(l[2:5])#slicing from index 2 to 5
+# print(l[0:])
+
+# items=["apple", "banana", "cherry"]
+# print(len(items))
+
+# items=[20,10,40,30,50,60]
+# print(sorted(items))#sorting list
+
+# a=(10,20)
+# print(sum(a))
+
+# items=["apple", "banana", "cherry","apple"]
+# print(items.index("banana"))#finding index of element)
+
+# print(items.count("apple"))#counting number of occurrences of element
+# rev=items.reverse()#reversing list
+# print(items)
+
+# items.sort()
+# print(items)
+
+# n=[10,20,[3,4],[5,6]]
+# print(n)#accessing nested list element
+# print(n[2][0])#accessing nested list element
+
+# list=[4,5,8,6,4,]
+# list.append(10)
+# list.insert(1,90)
+# list.pop(2)
+# print(list[0:])
+
+l=[9,8,7,4,5,2,]
+l.sort()
+print(l)
+l.reverse()
+print(l)
